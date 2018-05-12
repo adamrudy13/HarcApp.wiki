@@ -5,6 +5,7 @@ I.	Opis aplikacji
 Aplikacja dedykowana jest harcerzom i harcerkom ze Stowarzyszenia Harcerskiego. Ma pomóc w uporządkowaniu sprawności harcerskich oraz zachęcić do ich zdobywania. Dzięki aplikacji harcerz czy harcerka będą mieli możliwość śledzenia postępów w zdobywanych sprawnościach oraz aktualizowania zmian. Możliwe będzie także przeglądanie całego spisu dostępnych do rozpisania sprawności oraz przeglądanie statystyk sprawności już zdobytych.
 
 II.	Wymagania funkcjonalne aplikacji 
+
 a)
 Nowy użytkownik zakłada swój lokalny profil podając:
 - imię i nazwisko
